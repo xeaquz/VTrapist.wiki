@@ -32,7 +32,8 @@ this result transforms into monitoring platform and can see the result data.
 ***
 
 # API Reference
-* Youtube API
+* Youtube API : Load and play youtube video in android application
+* Firebase : Manage user information using authentication and data of user, video using cloud firestore
 * Peak Detection API (scipy.signal - find_peaks) : find peak using input data
 * Moving Average API : process noise data
 * Dtrend API (obspy.signal.detrend) : process noise data
@@ -46,6 +47,7 @@ this result transforms into monitoring platform and can see the result data.
 # Installation Environment
 * Python 3.6.5
 * Anaconda 4.5.4
+* Android Studio 3.3.2
 
 # PowerPoint download link
 https://www.dropbox.com/scl/fi/zjnizsn6xn5bovkieg1p0/3_-_-_-_1.pptx?dl=0&rlkey=9dbcil2cvgazszkndltzplpk7
@@ -54,7 +56,7 @@ https://www.dropbox.com/scl/fi/zjnizsn6xn5bovkieg1p0/3_-_-_-_1.pptx?dl=0&rlkey=9
 
 GACHON UNIVERSITY SOFTWARE / GRADUATION PROJECT @ 2020
 * Yeseul Lim (yesll0210@naver.com)
-* Jieun Shin
+* Jieun Shin (xeaquz@gmail.com)
 * Jaewook Cha (ckwodnr115@naver.com)
 
 
