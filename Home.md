@@ -40,6 +40,10 @@ this result transforms into monitoring platform and can see the result data.
 * Shi Tomashi Corner detection
 * Lucas Kanade(Pyramid Structure)
 
+# Installation Environment
+Python 3.6.5
+Anaconda 4.5.4
+
 # PowerPoint download link
 https://www.dropbox.com/scl/fi/zjnizsn6xn5bovkieg1p0/3_-_-_-_1.pptx?dl=0&rlkey=9dbcil2cvgazszkndltzplpk7
 
