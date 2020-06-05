@@ -15,7 +15,9 @@ this result sends to monitoring server. In server detects the keyframe that user
 this result transforms into monitoring platform and can see the result data.
 
 # Feature
-1. 
+1. Monitoring platform
+2. Measuring biological signal and anxiety index analysis
+3. Video Analysis
 
 # Example Code
 code code code code code code code code code code code 
