@@ -31,6 +31,9 @@ code code code code code code code code code code code
 # API Reference
 * Youtube API
 * Peak Detection API
+* OpenCV
+* Shi Tomashi Corner detection
+* Lucas Kanade(Pyramid Structure)
 
 ***
 GACHON UNIVERSITY SOFTWARE / GRADUATION PROJECT @ 2020
