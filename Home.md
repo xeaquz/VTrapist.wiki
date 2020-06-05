@@ -30,6 +30,7 @@ code code code code code code code code code code code
 
 # API Reference
 * Youtube API
+* Peak Detection API
 
 ***
 GACHON UNIVERSITY SOFTWARE / GRADUATION PROJECT @ 2020
