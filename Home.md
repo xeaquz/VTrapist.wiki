@@ -33,7 +33,9 @@ this result transforms into monitoring platform and can see the result data.
 
 # API Reference
 * Youtube API
-* Peak Detection API
+* Peak Detection API (scipy.signal - find_peaks) : find peak using input data
+* Moving Average API : process noise data
+* Dtrend API (obspy.signal.detrend) : process noise data
 * OpenCV
 * Shi Tomashi Corner detection
 * Lucas Kanade(Pyramid Structure)
