@@ -35,6 +35,10 @@ code code code code code code code code code code code
 * Shi Tomashi Corner detection
 * Lucas Kanade(Pyramid Structure)
 
+# PowerPoint download link
+https://www.dropbox.com/scl/fi/zjnizsn6xn5bovkieg1p0/3_-_-_-_1.pptx?dl=0&rlkey=9dbcil2cvgazszkndltzplpk7
+
+
 ***
 GACHON UNIVERSITY SOFTWARE / GRADUATION PROJECT @ 2020
 * Yeseul Lim
