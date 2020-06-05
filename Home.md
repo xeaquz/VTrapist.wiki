@@ -43,7 +43,6 @@ https://www.dropbox.com/scl/fi/zjnizsn6xn5bovkieg1p0/3_-_-_-_1.pptx?dl=0&rlkey=9
 
 ***
 
-***
 GACHON UNIVERSITY SOFTWARE / GRADUATION PROJECT @ 2020
 * Yeseul Lim
 * Jieun Shin
