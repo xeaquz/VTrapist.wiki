@@ -16,8 +16,14 @@ this result transforms into monitoring platform and can see the result data.
 
 # Feature
 1. Monitoring platform
+![위키_feature1](https://user-images.githubusercontent.com/44634582/83879098-134dc780-a778-11ea-9040-40d057a96b56.png)
+
 2. Measuring biological signal and anxiety index analysis
+![위키_feature2](https://user-images.githubusercontent.com/44634582/83879195-3bd5c180-a778-11ea-8be0-412553d9d1b7.png)
+
 3. Video Analysis
+![위키_feature3](https://user-images.githubusercontent.com/44634582/83879303-66c01580-a778-11ea-8a46-2d1ff344df33.png)
+
 
 # Example Code
 code code code code code code code code code code code 
