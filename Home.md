@@ -13,6 +13,7 @@ It can help people who has phobia like(acrophobia, arachnophobia, claustrophobia
 
 # Idea
 ![](https://user-images.githubusercontent.com/44600628/83789763-2443fd80-a6d2-11ea-856b-b8f207e71c00.PNG)
+
 User watch video by using VR, at same time check body signal including heart rate.
 this result sends to monitoring server. In server detects the keyframe that user watches and analysis anxiety index.
 this result transforms into monitoring platform and can see the result data.
