@@ -42,6 +42,7 @@ Also, the topics of the events are stored in order in the list.
 # 5) Load data
 Load GSR and Heart Rate data.
 You can data through graph.
+
 --> **instance.load_data(file name)**
 
 <img width="252" alt="5" src="https://user-images.githubusercontent.com/44634582/85876337-85ae4680-b810-11ea-97ec-28ff0a041fd0.png">
