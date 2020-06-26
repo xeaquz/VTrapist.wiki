@@ -22,9 +22,9 @@ You can check parameter which you typed
 
 --> instance.print_info()
 
-<img width="198" alt="3" src="https://user-images.githubusercontent.com/44634582/85876334-8515b000-b810-11ea-8dd2-02882e13c088.png">
+<img width="98" alt="3" src="https://user-images.githubusercontent.com/44634582/85876334-8515b000-b810-11ea-8dd2-02882e13c088.png">
 
-<img width="822" alt="13" src="https://user-images.githubusercontent.com/44634582/85876324-82b35600-b810-11ea-901d-ffa3272b9ce1.png">
+<img width="922" alt="13" src="https://user-images.githubusercontent.com/44634582/85876324-82b35600-b810-11ea-901d-ffa3272b9ce1.png">
 
 # 4) Set event time and video index by subject
 Subject : Unpleasant, Pleasant, Neutral
@@ -35,7 +35,7 @@ Also, the topics of the events are stored in order in the list.
 
 --> instance.set_index_time()
 
-<img width="122" alt="4" src="https://user-images.githubusercontent.com/44634582/85876335-85ae4680-b810-11ea-9982-5d28162585e4.png">
+<img width="222" alt="4" src="https://user-images.githubusercontent.com/44634582/85876335-85ae4680-b810-11ea-9982-5d28162585e4.png">
 
 <img width="805" alt="14" src="https://user-images.githubusercontent.com/44634582/85876326-834bec80-b810-11ea-8dbc-9dac2870132b.png">
 
