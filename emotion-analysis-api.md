@@ -86,22 +86,5 @@ You can check analysis results.
 --> instance.gsr_analysis_result()
 
 # Code Examples
-test = emotional_analysis(2000, 36, 8, 12)
-test.print_info()
-test.set_index_time()
-test.load_data('data1.txt')
-test.filtering(500, 5, 800, 5)
-test.categorizing()
-test.analyze_gsr(0.1)
-test.analyze_hr(0.01, 500)
-
-test2 = emotional_analysis(2000, 36, 8, 16)
-test2.print_info()
-test2.set_index_time()
-test2.load_data('data2.txt')
-test2.filtering(500, 5, 800, 5)
-test2.categorizing()
-test2.analyze_gsr(0.1)
-test2.analyze_hr(0.01, 500)
 
 When test2, apply adaptive threshold using initial user's max signal and threshold
