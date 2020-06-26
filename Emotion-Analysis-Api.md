@@ -1,7 +1,7 @@
 # 1) Import module
 --> from emotion import emotional_analysis
 
-**!!  image 1  !!**
+<img width="224" alt="1" src="https://user-images.githubusercontent.com/44634582/85876291-77602a80-b810-11ea-9642-a1177e5d0f4a.png">
 
 # 2) Create instance
 Need 4 parameters.
