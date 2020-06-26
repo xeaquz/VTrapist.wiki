@@ -22,9 +22,9 @@ You can check parameter which you typed
 
 --> instance.print_info()
 
-<img width="198" alt="3" src="https://user-images.githubusercontent.com/44634582/85876334-8515b000-b810-11ea-8dd2-02882e13c088.png">
+<img width="138" alt="3" src="https://user-images.githubusercontent.com/44634582/85876334-8515b000-b810-11ea-8dd2-02882e13c088.png">
 
-<img width="722" alt="13" src="https://user-images.githubusercontent.com/44634582/85876324-82b35600-b810-11ea-901d-ffa3272b9ce1.png">
+<img width="822" alt="13" src="https://user-images.githubusercontent.com/44634582/85876324-82b35600-b810-11ea-901d-ffa3272b9ce1.png">
 
 # 4) Set event time and video index by subject
 Subject : Unpleasant, Pleasant, Neutral
