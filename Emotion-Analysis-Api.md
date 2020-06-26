@@ -90,9 +90,9 @@ If not initial user, the user-entered threshold do not affect the analysis resul
 --> instance.analyze_gsr(threshold)
 
 <img width="208" alt="8" src="https://user-images.githubusercontent.com/44634582/85876345-86df7380-b810-11ea-8bbe-92703cc51d30.png">
-
+<br>
 <img width="369" alt="16" src="https://user-images.githubusercontent.com/44634582/85876328-83e48300-b810-11ea-8ffe-befca660d5e3.png">
-
+<br>
 <img width="175" alt="17" src="https://user-images.githubusercontent.com/44634582/85876329-83e48300-b810-11ea-8b17-60b54fbc0cb5.png">
 
 # 9 ) Analyze Heart Rate
@@ -107,7 +107,7 @@ After peak detection, compute heart rate.
 --> instance.analyze_hr(threshold, distance)
 
 <img width="240" alt="9" src="https://user-images.githubusercontent.com/44634582/85876314-80e99280-b810-11ea-9f17-e220f2b15a80.png">
-
+<br>
 <img width="469" alt="18" src="https://user-images.githubusercontent.com/44634582/85876330-847d1980-b810-11ea-9ae9-078770d82dfb.png">
 
 # +) Check GSR analysis results
@@ -116,12 +116,12 @@ You can check analysis results.
 --> instance.gsr_analysis_result()
 
 <img width="239" alt="10" src="https://user-images.githubusercontent.com/44634582/85876318-821abf80-b810-11ea-8728-bccc16420c65.png">
-
+<br>
 <img width="296" alt="19" src="https://user-images.githubusercontent.com/44634582/85876331-847d1980-b810-11ea-828e-a602288b304f.png">
 
 # Code Examples
 <img width="316" alt="11" src="https://user-images.githubusercontent.com/44634582/85876320-821abf80-b810-11ea-8fd4-7891b660a58d.png">
-
+<br>
 <img width="323" alt="12" src="https://user-images.githubusercontent.com/44634582/85876723-184ee580-b811-11ea-904f-81d9d03946dc.png">
 
 
