@@ -20,10 +20,67 @@ You can check parameter which you typed
 
 # 4) Set event time and video index by subject
 Subject : Unpleasant, Pleasant, Neutral
+
+timestamp at which the event occurs are stored in the list.
+
+Also, the topics of the events are stored in order in the list.
+
 --> instance.set_index_time()
 
 # 5) Load data
-Load GSR and Heart Rate data
+Load GSR and Heart Rate data.
+You can data through graph.
 --> instance.load_data(file name)
 
-# 
+# 6) filtering data
+Eliminate noise in each data through Dtrend and Moving average filter
+
+gsr_window = Moving average filter window size for gsr
+
+gsr_order = dtrend order for gsr
+
+hr_window = Moving average filter window size for heart rate
+
+hr_order = dtrend order for heart rate
+
+--> instance.filtering(gsr_window, gsr_order, hr_window, hr_order)
+
+# 7) Categorize data by event's subject
+First, compute average for data(3 seconds before event ~ When the event occurred)
+
+Second, compute deviations using averaging using data(When the event occurred ~ 6 seconds after event)
+
+Third, Divide the data according to the subject.
+
+If heart rate, just divide the data for 3 seconds before event ~ 6 seconds after event according to the subject.
+
+You just use this code.
+
+--> instance.categorizing()
+
+# 8) Analyze GSR Data
+Analyze GSR and determine emotion.
+
+You can check the analysis results at the bottom.
+
+threshold : threshold for peak detection
+
+If not initial user, the user-entered threshold do not affect the analysis results because use adaptive threshold.
+
+--> instance.analyze_gsr(threshold)
+
+# 9 ) Analyze Heart Rate
+Analyze Heart Rate.
+
+threshold : threshold for peak detection
+
+distance : he peak is detected when it exceeds the distance.
+
+After peak detection, compute heart rate.
+
+--> instance.analyze_hr(threshold, distance)
+
+# +) Check GSR analysis results
+You can check analysis results.
+
+--> instance.gsr_analysis_result()
