@@ -15,7 +15,7 @@ user time : time when first biometric signal is detected about first event for e
 
 --> instance = emotional_analysis(sampling rate, event size, start time, user time)
 
-**!!  image 2  !!**
+<img width="236" alt="2" src="https://user-images.githubusercontent.com/44634582/85876333-8515b000-b810-11ea-9c35-b0a5cb2170c5.png">
 
 # 3) Check parameters
 You can check parameter which you typed
