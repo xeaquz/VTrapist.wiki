@@ -35,9 +35,9 @@ Also, the topics of the events are stored in order in the list.
 
 --> instance.set_index_time()
 
-<img width="222" alt="4" src="https://user-images.githubusercontent.com/44634582/85876335-85ae4680-b810-11ea-9982-5d28162585e4.png">
+<img width="122" alt="4" src="https://user-images.githubusercontent.com/44634582/85876335-85ae4680-b810-11ea-9982-5d28162585e4.png">
 
-<img width="705" alt="14" src="https://user-images.githubusercontent.com/44634582/85876326-834bec80-b810-11ea-8dbc-9dac2870132b.png">
+<img width="805" alt="14" src="https://user-images.githubusercontent.com/44634582/85876326-834bec80-b810-11ea-8dbc-9dac2870132b.png">
 
 # 5) Load data
 Load GSR and Heart Rate data.
