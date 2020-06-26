@@ -22,9 +22,9 @@ You can check parameter which you typed
 
 --> instance.print_info()
 
-**!!  image 3  !!**
+<img width="198" alt="3" src="https://user-images.githubusercontent.com/44634582/85876334-8515b000-b810-11ea-8dd2-02882e13c088.png">
 
-**!!  image 13 !!**
+<img width="622" alt="13" src="https://user-images.githubusercontent.com/44634582/85876324-82b35600-b810-11ea-901d-ffa3272b9ce1.png">
 
 # 4) Set event time and video index by subject
 Subject : Unpleasant, Pleasant, Neutral
@@ -35,18 +35,18 @@ Also, the topics of the events are stored in order in the list.
 
 --> instance.set_index_time()
 
-**!!  image 4  !!**
+<img width="122" alt="4" src="https://user-images.githubusercontent.com/44634582/85876335-85ae4680-b810-11ea-9982-5d28162585e4.png">
 
-**!!  image 14 !!**
+<img width="605" alt="14" src="https://user-images.githubusercontent.com/44634582/85876326-834bec80-b810-11ea-8dbc-9dac2870132b.png">
 
 # 5) Load data
 Load GSR and Heart Rate data.
 You can data through graph.
 --> instance.load_data(file name)
 
-**!!  image 5  !!**
+<img width="152" alt="5" src="https://user-images.githubusercontent.com/44634582/85876337-85ae4680-b810-11ea-97ec-28ff0a041fd0.png">
 
-**!!  image 15 !!**
+<img width="371" alt="15" src="https://user-images.githubusercontent.com/44634582/85876327-834bec80-b810-11ea-8ef3-47bcb6ca2426.png">
 
 # 6) filtering data
 Eliminate noise in each data through Dtrend and Moving average filter
@@ -61,7 +61,7 @@ hr_order = dtrend order for heart rate
 
 --> instance.filtering(gsr_window, gsr_order, hr_window, hr_order)
 
-**!!  image 6  !!**
+<img width="170" alt="6" src="https://user-images.githubusercontent.com/44634582/85876340-8646dd00-b810-11ea-8aa0-5a1be693ec75.png">
 
 # 7) Categorize data by event's subject
 First, compute average for data(3 seconds before event ~ When the event occurred)
@@ -76,7 +76,7 @@ You just use this code.
 
 --> instance.categorizing()
 
-**!!  image 7  !!**
+<img width="108" alt="7" src="https://user-images.githubusercontent.com/44634582/85876343-86df7380-b810-11ea-9930-a43ffa15fe02.png">
 
 # 8) Analyze GSR Data
 Analyze GSR and determine emotion.
@@ -89,11 +89,11 @@ If not initial user, the user-entered threshold do not affect the analysis resul
 
 --> instance.analyze_gsr(threshold)
 
-**!!  image 8  !!**
+<img width="108" alt="8" src="https://user-images.githubusercontent.com/44634582/85876345-86df7380-b810-11ea-8bbe-92703cc51d30.png">
 
-**!!  image 16 !!**
+<img width="269" alt="16" src="https://user-images.githubusercontent.com/44634582/85876328-83e48300-b810-11ea-8ffe-befca660d5e3.png">
 
-**!!  image 17 !!**
+<img width="75" alt="17" src="https://user-images.githubusercontent.com/44634582/85876329-83e48300-b810-11ea-8b17-60b54fbc0cb5.png">
 
 # 9 ) Analyze Heart Rate
 Analyze Heart Rate.
@@ -106,23 +106,23 @@ After peak detection, compute heart rate.
 
 --> instance.analyze_hr(threshold, distance)
 
-**!!  image 9  !!**
+<img width="140" alt="9" src="https://user-images.githubusercontent.com/44634582/85876314-80e99280-b810-11ea-9f17-e220f2b15a80.png">
 
-**!!  image 18  !!**
+<img width="369" alt="18" src="https://user-images.githubusercontent.com/44634582/85876330-847d1980-b810-11ea-9ae9-078770d82dfb.png">
 
 # +) Check GSR analysis results
 You can check analysis results.
 
 --> instance.gsr_analysis_result()
 
-**!!  image 10  !!**
+<img width="139" alt="10" src="https://user-images.githubusercontent.com/44634582/85876318-821abf80-b810-11ea-8728-bccc16420c65.png">
 
-**!!  image 19 !!**
+<img width="196" alt="19" src="https://user-images.githubusercontent.com/44634582/85876331-847d1980-b810-11ea-828e-a602288b304f.png">
 
 # Code Examples
-**!!  image 11  !!**
+<img width="216" alt="11" src="https://user-images.githubusercontent.com/44634582/85876320-821abf80-b810-11ea-8fd4-7891b660a58d.png">
 
-**!!  image 12  !!**
+<img width="223" alt="12" src="https://user-images.githubusercontent.com/44634582/85876723-184ee580-b811-11ea-904f-81d9d03946dc.png">
 
 
 When test2, apply adaptive threshold using initial user's max signal and threshold
