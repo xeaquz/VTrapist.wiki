@@ -1,7 +1,7 @@
 # 1) Import module
 --> from emotion import emotional_analysis
 
-**!!  image1  !!**
+**!!  image 1  !!**
 
 # 2) Create instance
 Need 4 parameters.
@@ -15,14 +15,14 @@ user time : time when first biometric signal is detected about first event for e
 
 --> instance = emotional_analysis(sampling rate, event size, start time, user time)
 
-**!!  image2  !!**
+**!!  image 2  !!**
 
 # 3) Check parameters
 You can check parameter which you typed
 
 --> instance.print_info()
 
-**!!  image3  !!**
+**!!  image 3  !!**
 
 # 4) Set event time and video index by subject
 Subject : Unpleasant, Pleasant, Neutral
@@ -33,14 +33,14 @@ Also, the topics of the events are stored in order in the list.
 
 --> instance.set_index_time()
 
-**!!  image4  !!**
+**!!  image 4  !!**
 
 # 5) Load data
 Load GSR and Heart Rate data.
 You can data through graph.
 --> instance.load_data(file name)
 
-**!!  image5  !!**
+**!!  image 5  !!**
 
 # 6) filtering data
 Eliminate noise in each data through Dtrend and Moving average filter
@@ -55,7 +55,7 @@ hr_order = dtrend order for heart rate
 
 --> instance.filtering(gsr_window, gsr_order, hr_window, hr_order)
 
-**!!  image6  !!**
+**!!  image 6  !!**
 
 # 7) Categorize data by event's subject
 First, compute average for data(3 seconds before event ~ When the event occurred)
@@ -70,7 +70,7 @@ You just use this code.
 
 --> instance.categorizing()
 
-**!!  image7  !!**
+**!!  image 7  !!**
 
 # 8) Analyze GSR Data
 Analyze GSR and determine emotion.
@@ -83,7 +83,7 @@ If not initial user, the user-entered threshold do not affect the analysis resul
 
 --> instance.analyze_gsr(threshold)
 
-**!!  image8  !!**
+**!!  image 8  !!**
 
 # 9 ) Analyze Heart Rate
 Analyze Heart Rate.
@@ -96,19 +96,19 @@ After peak detection, compute heart rate.
 
 --> instance.analyze_hr(threshold, distance)
 
-**!!  image9  !!**
+**!!  image 9  !!**
 
 # +) Check GSR analysis results
 You can check analysis results.
 
 --> instance.gsr_analysis_result()
 
-**!!  image10  !!**
+**!!  image 10  !!**
 
 # Code Examples
-**!!  image11  !!**
+**!!  image 11  !!**
 
-**!!  image12  !!**
+**!!  image 12  !!**
 
 
 When test2, apply adaptive threshold using initial user's max signal and threshold
