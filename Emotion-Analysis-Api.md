@@ -35,18 +35,18 @@ Also, the topics of the events are stored in order in the list.
 
 --> instance.set_index_time()
 
-<img width="122" alt="4" src="https://user-images.githubusercontent.com/44634582/85876335-85ae4680-b810-11ea-9982-5d28162585e4.png">
+<img width="222" alt="4" src="https://user-images.githubusercontent.com/44634582/85876335-85ae4680-b810-11ea-9982-5d28162585e4.png">
 
-<img width="605" alt="14" src="https://user-images.githubusercontent.com/44634582/85876326-834bec80-b810-11ea-8dbc-9dac2870132b.png">
+<img width="705" alt="14" src="https://user-images.githubusercontent.com/44634582/85876326-834bec80-b810-11ea-8dbc-9dac2870132b.png">
 
 # 5) Load data
 Load GSR and Heart Rate data.
 You can data through graph.
 --> instance.load_data(file name)
 
-<img width="152" alt="5" src="https://user-images.githubusercontent.com/44634582/85876337-85ae4680-b810-11ea-97ec-28ff0a041fd0.png">
+<img width="252" alt="5" src="https://user-images.githubusercontent.com/44634582/85876337-85ae4680-b810-11ea-97ec-28ff0a041fd0.png">
 
-<img width="371" alt="15" src="https://user-images.githubusercontent.com/44634582/85876327-834bec80-b810-11ea-8ef3-47bcb6ca2426.png">
+<img width="471" alt="15" src="https://user-images.githubusercontent.com/44634582/85876327-834bec80-b810-11ea-8ef3-47bcb6ca2426.png">
 
 # 6) filtering data
 Eliminate noise in each data through Dtrend and Moving average filter
@@ -61,7 +61,7 @@ hr_order = dtrend order for heart rate
 
 --> instance.filtering(gsr_window, gsr_order, hr_window, hr_order)
 
-<img width="170" alt="6" src="https://user-images.githubusercontent.com/44634582/85876340-8646dd00-b810-11ea-8aa0-5a1be693ec75.png">
+<img width="270" alt="6" src="https://user-images.githubusercontent.com/44634582/85876340-8646dd00-b810-11ea-8aa0-5a1be693ec75.png">
 
 # 7) Categorize data by event's subject
 First, compute average for data(3 seconds before event ~ When the event occurred)
@@ -76,7 +76,7 @@ You just use this code.
 
 --> instance.categorizing()
 
-<img width="108" alt="7" src="https://user-images.githubusercontent.com/44634582/85876343-86df7380-b810-11ea-9930-a43ffa15fe02.png">
+<img width="208" alt="7" src="https://user-images.githubusercontent.com/44634582/85876343-86df7380-b810-11ea-9930-a43ffa15fe02.png">
 
 # 8) Analyze GSR Data
 Analyze GSR and determine emotion.
@@ -89,11 +89,11 @@ If not initial user, the user-entered threshold do not affect the analysis resul
 
 --> instance.analyze_gsr(threshold)
 
-<img width="108" alt="8" src="https://user-images.githubusercontent.com/44634582/85876345-86df7380-b810-11ea-8bbe-92703cc51d30.png">
+<img width="208" alt="8" src="https://user-images.githubusercontent.com/44634582/85876345-86df7380-b810-11ea-8bbe-92703cc51d30.png">
 
-<img width="269" alt="16" src="https://user-images.githubusercontent.com/44634582/85876328-83e48300-b810-11ea-8ffe-befca660d5e3.png">
+<img width="369" alt="16" src="https://user-images.githubusercontent.com/44634582/85876328-83e48300-b810-11ea-8ffe-befca660d5e3.png">
 
-<img width="75" alt="17" src="https://user-images.githubusercontent.com/44634582/85876329-83e48300-b810-11ea-8b17-60b54fbc0cb5.png">
+<img width="175" alt="17" src="https://user-images.githubusercontent.com/44634582/85876329-83e48300-b810-11ea-8b17-60b54fbc0cb5.png">
 
 # 9 ) Analyze Heart Rate
 Analyze Heart Rate.
@@ -106,23 +106,23 @@ After peak detection, compute heart rate.
 
 --> instance.analyze_hr(threshold, distance)
 
-<img width="140" alt="9" src="https://user-images.githubusercontent.com/44634582/85876314-80e99280-b810-11ea-9f17-e220f2b15a80.png">
+<img width="240" alt="9" src="https://user-images.githubusercontent.com/44634582/85876314-80e99280-b810-11ea-9f17-e220f2b15a80.png">
 
-<img width="369" alt="18" src="https://user-images.githubusercontent.com/44634582/85876330-847d1980-b810-11ea-9ae9-078770d82dfb.png">
+<img width="469" alt="18" src="https://user-images.githubusercontent.com/44634582/85876330-847d1980-b810-11ea-9ae9-078770d82dfb.png">
 
 # +) Check GSR analysis results
 You can check analysis results.
 
 --> instance.gsr_analysis_result()
 
-<img width="139" alt="10" src="https://user-images.githubusercontent.com/44634582/85876318-821abf80-b810-11ea-8728-bccc16420c65.png">
+<img width="239" alt="10" src="https://user-images.githubusercontent.com/44634582/85876318-821abf80-b810-11ea-8728-bccc16420c65.png">
 
-<img width="196" alt="19" src="https://user-images.githubusercontent.com/44634582/85876331-847d1980-b810-11ea-828e-a602288b304f.png">
+<img width="296" alt="19" src="https://user-images.githubusercontent.com/44634582/85876331-847d1980-b810-11ea-828e-a602288b304f.png">
 
 # Code Examples
-<img width="216" alt="11" src="https://user-images.githubusercontent.com/44634582/85876320-821abf80-b810-11ea-8fd4-7891b660a58d.png">
+<img width="316" alt="11" src="https://user-images.githubusercontent.com/44634582/85876320-821abf80-b810-11ea-8fd4-7891b660a58d.png">
 
-<img width="223" alt="12" src="https://user-images.githubusercontent.com/44634582/85876723-184ee580-b811-11ea-904f-81d9d03946dc.png">
+<img width="323" alt="12" src="https://user-images.githubusercontent.com/44634582/85876723-184ee580-b811-11ea-904f-81d9d03946dc.png">
 
 
 When test2, apply adaptive threshold using initial user's max signal and threshold
