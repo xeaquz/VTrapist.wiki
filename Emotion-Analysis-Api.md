@@ -45,7 +45,7 @@ You can data through graph.
 --> instance.load_data(file name)
 
 <img width="252" alt="5" src="https://user-images.githubusercontent.com/44634582/85876337-85ae4680-b810-11ea-97ec-28ff0a041fd0.png">
-
+<br>
 <img width="471" alt="15" src="https://user-images.githubusercontent.com/44634582/85876327-834bec80-b810-11ea-8ef3-47bcb6ca2426.png">
 
 # 6) filtering data
