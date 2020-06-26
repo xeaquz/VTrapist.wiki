@@ -1,7 +1,7 @@
 # 1) Import module
 --> from emotion import emotional_analysis
 
-<img width="224" alt="1" src="https://user-images.githubusercontent.com/44634582/85876291-77602a80-b810-11ea-9642-a1177e5d0f4a.png">
+<img width="324" alt="1" src="https://user-images.githubusercontent.com/44634582/85876291-77602a80-b810-11ea-9642-a1177e5d0f4a.png">
 
 # 2) Create instance
 Need 4 parameters.
@@ -15,7 +15,7 @@ user time : time when first biometric signal is detected about first event for e
 
 --> instance = emotional_analysis(sampling rate, event size, start time, user time)
 
-<img width="236" alt="2" src="https://user-images.githubusercontent.com/44634582/85876333-8515b000-b810-11ea-9c35-b0a5cb2170c5.png">
+<img width="336" alt="2" src="https://user-images.githubusercontent.com/44634582/85876333-8515b000-b810-11ea-9c35-b0a5cb2170c5.png">
 
 # 3) Check parameters
 You can check parameter which you typed
