@@ -51,7 +51,7 @@ this result transforms into monitoring platform and can see the result data.
 * Android Studio 3.3.2
 
 # PowerPoint download link
-https://www.dropbox.com/scl/fi/zjnizsn6xn5bovkieg1p0/3_-_-_-_1.pptx?dl=0&rlkey=9dbcil2cvgazszkndltzplpk7
+https://www.dropbox.com/scl/fi/zavz9jllojpfmkcbmqfgs/3_-_-_.pptx?dl=0&rlkey=i9itgwib97f22g91ah7wzao24
 
 ***
 
