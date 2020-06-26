@@ -24,6 +24,8 @@ You can check parameter which you typed
 
 **!!  image 3  !!**
 
+**!!  image 13 !!**
+
 # 4) Set event time and video index by subject
 Subject : Unpleasant, Pleasant, Neutral
 
@@ -35,12 +37,16 @@ Also, the topics of the events are stored in order in the list.
 
 **!!  image 4  !!**
 
+**!!  image 14 !!**
+
 # 5) Load data
 Load GSR and Heart Rate data.
 You can data through graph.
 --> instance.load_data(file name)
 
 **!!  image 5  !!**
+
+**!!  image 15 !!**
 
 # 6) filtering data
 Eliminate noise in each data through Dtrend and Moving average filter
@@ -85,6 +91,10 @@ If not initial user, the user-entered threshold do not affect the analysis resul
 
 **!!  image 8  !!**
 
+**!!  image 16 !!**
+
+**!!  image 17 !!**
+
 # 9 ) Analyze Heart Rate
 Analyze Heart Rate.
 
@@ -98,12 +108,16 @@ After peak detection, compute heart rate.
 
 **!!  image 9  !!**
 
+**!!  image 18  !!**
+
 # +) Check GSR analysis results
 You can check analysis results.
 
 --> instance.gsr_analysis_result()
 
 **!!  image 10  !!**
+
+**!!  image 19 !!**
 
 # Code Examples
 **!!  image 11  !!**
