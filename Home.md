@@ -1,5 +1,4 @@
-Welcome to the VTrapist wiki!
-presentation: https://youtu.be/tUXehMMy-yY
+Presentation: https://youtu.be/tUXehMMy-yY
 
 ***
 
