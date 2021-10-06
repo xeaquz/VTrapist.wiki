@@ -27,7 +27,7 @@ You can check parameter which you typed
 <img width="822" alt="13" src="https://user-images.githubusercontent.com/44634582/85876324-82b35600-b810-11ea-901d-ffa3272b9ce1.png">
 
 # 4) Set event time and video index by subject
-Subject : Unpleasant, Pleasant, Neutral
+Subject : Unpleasant or Pleasant, Neutral
 
 timestamp at which the event occurs are stored in the list.
 
